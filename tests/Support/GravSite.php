@@ -225,10 +225,16 @@ final class GravSite
         return $this->runDir;
     }
 
-    /** Forget cached page data after a test edits one of its fixture pages. */
+    /**
+     * Forget cached page data after a test edits one of its fixture pages.
+     *
+     * Grav 2 keeps the page scan under `cache/compiled/pages`; `cache/pages`
+     * is the location Grav 1 used and is removed for good measure.
+     */
     public function clearPageCache(): void
     {
         self::remove($this->runDir . '/cache/pages');
+        self::remove($this->runDir . '/cache/compiled/pages');
     }
 
     /** Forget generated PDFs between cases that intentionally reuse a route. */
