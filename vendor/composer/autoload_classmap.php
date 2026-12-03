@@ -285,6 +285,7 @@ return array(
     'Grav\\Plugin\\Pdf\\Engine\\Gotenberg\\Outline' => $baseDir . '/classes/Engine/Gotenberg/Outline.php',
     'Grav\\Plugin\\Pdf\\Engine\\Gotenberg\\Unavailable' => $baseDir . '/classes/Engine/Gotenberg/Unavailable.php',
     'Grav\\Plugin\\Pdf\\Engine\\PhpPdf' => $baseDir . '/classes/Engine/PhpPdf.php',
+    'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\DestinationNames' => $baseDir . '/classes/Engine/PhpPdf/DestinationNames.php',
     'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\FontResolver' => $baseDir . '/classes/Engine/PhpPdf/FontResolver.php',
     'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\HtmlElementHandler' => $baseDir . '/classes/Engine/PhpPdf/HtmlElementHandler.php',
     'Grav\\Plugin\\Pdf\\Engine\\Router' => $baseDir . '/classes/Engine/Router.php',

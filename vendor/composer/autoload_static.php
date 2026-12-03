@@ -308,6 +308,7 @@ class ComposerStaticInit49c9e104b12e9a3a525a49fb95227c03
         'Grav\\Plugin\\Pdf\\Engine\\Gotenberg\\Outline' => __DIR__ . '/../..' . '/classes/Engine/Gotenberg/Outline.php',
         'Grav\\Plugin\\Pdf\\Engine\\Gotenberg\\Unavailable' => __DIR__ . '/../..' . '/classes/Engine/Gotenberg/Unavailable.php',
         'Grav\\Plugin\\Pdf\\Engine\\PhpPdf' => __DIR__ . '/../..' . '/classes/Engine/PhpPdf.php',
+        'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\DestinationNames' => __DIR__ . '/../..' . '/classes/Engine/PhpPdf/DestinationNames.php',
         'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\FontResolver' => __DIR__ . '/../..' . '/classes/Engine/PhpPdf/FontResolver.php',
         'Grav\\Plugin\\Pdf\\Engine\\PhpPdf\\HtmlElementHandler' => __DIR__ . '/../..' . '/classes/Engine/PhpPdf/HtmlElementHandler.php',
         'Grav\\Plugin\\Pdf\\Engine\\Router' => __DIR__ . '/../..' . '/classes/Engine/Router.php',

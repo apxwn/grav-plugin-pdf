@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+* **A page with a numbered heading no longer crashes the built-in engine.** The page-toc plugin slugs a
+  heading that is only a number (`## 1.`) to `id="1"`, and php-pdf registers a heading's id as a named
+  destination — but it keys destinations in a PHP array, where the string `1` becomes the integer `1`,
+  and its writer then passes that key to a method that requires a string. The request ended in a
+  `TypeError` and no document was written. Every identifier PHP would coerce is now given a
+  `pdf:1`-style destination name for the built-in engine, with the ids, names and fragment links
+  rewritten together so a heading keeps its target and the table of contents keeps its link. Strings
+  PHP already keeps as strings (`01`, `1.0`, `+1`, values beyond the integer range) and ordinary ids are
+  untouched. Reported against php-pdf 1.28.0, which has no guard.
+
 ## 1.5.1 — 2026-11-24
 
 ### Fixed

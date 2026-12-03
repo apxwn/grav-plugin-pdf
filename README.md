@@ -727,6 +727,14 @@ anchors are placed inside the element they name, where they join its first line,
 shifts: the same content gives the same page count and the same page numbers. A list item
 and a link are the exceptions, and take theirs in front; see `Html::anchors()` for why.
 
+An identifier PHP would turn into an integer array key is renamed for the built-in engine. A
+destination is keyed by name in a PHP array, so a numeric id — a heading that is only a
+number, `## 1.`, is slugged to `id="1"` by the page-toc plugin — becomes `int(1)`, and
+php-pdf's writer rejects that key. The id, its `<a name>` value and the fragment links
+pointing at it are rewritten together to a `pdf:1`-style name, so the heading keeps its
+target and the table of contents keeps its link. Non-numeric ids are untouched, and the
+external engine receives the original ids, which Chromium handles natively.
+
 In a book every entry also gets a namespace of its own — `pdf3:fn:1` — on its ids and on the
 fragment links pointing at them. Each article numbers its own footnotes from one and names
 its headings after its own text, so names repeat by construction, and a named destination is

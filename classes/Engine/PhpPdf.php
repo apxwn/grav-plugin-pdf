@@ -22,6 +22,7 @@ use Dskripchenko\PhpPdf\Style\PageSetup;
 use Dskripchenko\PhpPdf\Style\PaperSize;
 use Grav\Common\Grav;
 use Grav\Plugin\Pdf\Config;
+use Grav\Plugin\Pdf\Engine\PhpPdf\DestinationNames;
 use Grav\Plugin\Pdf\Engine\PhpPdf\FontResolver;
 use Grav\Plugin\Pdf\Engine\PhpPdf\HtmlElementHandler;
 use Grav\Plugin\Pdf\Furniture;
@@ -74,6 +75,10 @@ final class PhpPdf implements Engine
         ]);
 
         $html = $this->relocateListAnchors($html);
+
+        // php-pdf stores a destination name as a PHP array key, so a numeric
+        // heading id would become an int and crash its writer. See the class.
+        $html = DestinationNames::normalise($html);
 
         $handler = new HtmlElementHandler();
         $parser = new HtmlParser(
