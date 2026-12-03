@@ -153,7 +153,7 @@ for required in \
     pdf/templates/pdf/article.html.twig \
     pdf/logo/.gitkeep
 do
-    printf '%s\n' "$entries" | grep -F -q "$required" || fail "Archive is missing: $required"
+    grep -F -q "$required" <<< "$entries" || fail "Archive is missing: $required"
 done
 
 while IFS= read -r entry; do
