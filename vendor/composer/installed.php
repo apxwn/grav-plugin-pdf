@@ -3,7 +3,7 @@
         'name' => 'apxwn/grav-plugin-pdf',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'dfa1dd2327235a757706496d3c47072a733ce592',
+        'reference' => 'b8b5c01bd016ac81bc5d278de82adb0a4a3d81de',
         'type' => 'grav-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'apxwn/grav-plugin-pdf' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'dfa1dd2327235a757706496d3c47072a733ce592',
+            'reference' => 'b8b5c01bd016ac81bc5d278de82adb0a4a3d81de',
             'type' => 'grav-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
